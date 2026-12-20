@@ -1,0 +1,263 @@
+
+/* ADMIN PANEL */
+
+.admin-page {
+  min-height: 100vh;
+  background: #101010;
+  color: white;
+  padding-bottom: 50px;
+}
+
+.admin-header {
+  background: #080808;
+  padding: 22px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid #333;
+}
+
+.admin-header h1 {
+  color: #e50914;
+  font-size: 27px;
+  font-weight: 900;
+}
+
+.admin-header p {
+  color: #aaa;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.admin-back-button {
+  background: #333;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 5px;
+  padding: 11px 18px;
+}
+
+.admin-back-button:hover {
+  background: #e50914;
+}
+
+.admin-content {
+  width: 90%;
+  max-width: 1200px;
+  margin: 35px auto;
+}
+
+.admin-content h2 {
+  font-size: 24px;
+  margin-bottom: 22px;
+}
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 45px;
+}
+
+.admin-stat-card {
+  background: #1c1c1c;
+  border: 1px solid #333;
+  border-left: 4px solid #e50914;
+  border-radius: 8px;
+  padding: 25px;
+}
+
+.admin-stat-card h3 {
+  color: #aaa;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.admin-stat-card strong {
+  font-size: 35px;
+  color: white;
+}
+
+.admin-form-section {
+  background: #1c1c1c;
+  padding: 28px;
+  border: 1px solid #333;
+  border-radius: 10px;
+  margin-bottom: 45px;
+}
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.admin-form input:not([type="checkbox"]),
+.admin-form textarea {
+  width: 100%;
+  padding: 13px;
+  background: #292929;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 5px;
+  outline: none;
+  font-size: 14px;
+}
+
+.admin-form input:focus,
+.admin-form textarea:focus {
+  border-color: #e50914;
+}
+
+.admin-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.admin-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.admin-checkbox input {
+  accent-color: #e50914;
+  width: 17px;
+  height: 17px;
+}
+
+.admin-submit-button {
+  padding: 13px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.admin-submit-button:hover {
+  background: #b80710;
+}
+
+.admin-cancel-button {
+  padding: 12px;
+  background: #444;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.admin-cancel-button:hover {
+  background: #555;
+}
+
+.admin-message {
+  color: #4ade80;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.admin-movies-section {
+  margin-top: 35px;
+}
+
+.admin-movie-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.admin-movie-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #1c1c1c;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 13px;
+}
+
+.admin-movie-item img {
+  width: 65px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.admin-movie-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-movie-details h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.admin-movie-details p {
+  color: #aaa;
+  font-size: 13px;
+}
+
+.admin-movie-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.admin-movie-actions button {
+  padding: 9px 15px;
+  border: none;
+  border-radius: 5px;
+  background: #333;
+  color: white;
+}
+
+.admin-movie-actions button:hover {
+  background: #555;
+}
+
+.admin-movie-actions .admin-delete-button {
+  background: #b80710;
+}
+
+.admin-movie-actions .admin-delete-button:hover {
+  background: #e50914;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .admin-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .admin-content {
+    width: 92%;
+  }
+
+  .admin-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-form-section {
+    padding: 18px;
+  }
+
+  .admin-movie-item {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .admin-movie-actions {
+    width: 100%;
+  }
+
+  .admin-movie-actions button {
+    flex: 1;
+  }
+}
